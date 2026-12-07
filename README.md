@@ -1,3 +1,11 @@
+# Safe Bridge — experimental Android test
+
+**Latest test checkpoint: [0.11.9 stamped video and one-tap sharing](experimental/0.11.9/README.md)** · [test APK](experimental/0.11.9/SafeBridge-0.11.9-stamped-video-lab-experimental.apk) · [Android source](experimental/0.11.9/SafeBridge-0.11.9-android-source.zip) · [SHA-256 checksums](experimental/0.11.9/SHA256SUMS).
+
+This is an experimental developer test, not an emergency-ready app. Native codec and recipient-app behavior await device testing; the live service remains unconfigured. The original prototype README below is historical and describes its own earlier package/build, not this checkpoint.
+
+---
+
 # Safe Bridge — rough Android prototype
 
 A U.S.-focused, independent safety/resource navigator. **Not an emergency service, hotline, reporting system or public-ready survivor tool.** Built at the owner's request as an initial APK for review.
