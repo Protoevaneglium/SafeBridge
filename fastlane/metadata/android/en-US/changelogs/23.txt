@@ -1,0 +1,1 @@
+Experimental restrained action-first UI: pinned emergency dialer and Quick Exit, one-touch capture and saved media, dedicated Support navigation. Prior recording and stamp logic retained.

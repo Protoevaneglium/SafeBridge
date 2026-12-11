@@ -1,0 +1,1 @@
+Millennium blue-gray theme: bolder native typography, layered tonal surfaces, rounded action groups, a prominent emergency dialer action, quick exit, and floating Home/Support/Privacy navigation. Existing capture and metadata logic preserved; owner-test only.

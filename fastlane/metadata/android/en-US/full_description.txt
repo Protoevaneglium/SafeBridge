@@ -1,0 +1,9 @@
+SafeBridge is an independent, free, U.S.-focused safety information and resource guide. Use offline guidance to learn about warning signs, safety choices, and ways to reach existing trained crisis responders. When you choose to contact a service, SafeBridge opens your phone dialer, SMS composer, or its official website. It does not dispatch rescue or automatically send messages.
+
+The app includes an ordinary functional calculator mode and a Quick Exit control. You can return to the safety guide from the calculator or restore the normal launcher setting. This is a user-controlled privacy feature, not a guarantee that installation or use will be hidden from Android, monitoring software, another person, or store records.
+
+Optional recording tools operate visibly while you are using them, with Android permissions. Save recordings and capture details locally and share them only through your chosen recipient app. Optional location tools are user-initiated; no public live-location service is configured in the experimental build.
+
+There is no account, in-app messaging, advertising, subscription, analytics, or push service. Intentional recordings, privacy settings, and optional location-session data may remain on your device; external calls, texts, browsing, and other device records can leave traces. SafeBridge is not an emergency service and is not affiliated with or endorsed by any linked provider.
+
+Current candidate is experimental and should not be relied on for emergency response.

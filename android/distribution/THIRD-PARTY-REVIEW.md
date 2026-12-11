@@ -1,0 +1,18 @@
+# Current Android source and component inventory
+
+Review date: December 11, 2026. Owner selected GPL-3.0-or-later for SafeBridge's own current Android code. Reviewed exact pre-license source d469f18411cc99c8decc9677873df5ef808591a4 and signed 0.11.11 APK, not unrelated repository files or historical binaries.
+
+| Item | Findings | Treatment |
+|---|---|---|
+| Native application and tests | Project Java classes under com.stange.safebridge, project build/test scripts; import inventory is Java / javax, Android platform, org.json as provided by Android, and project-local classes. No vendored JAR, AAR, native binary, Gradle/Maven dependency bundle, Google Play Services or paid SDK was found in the inspected current source. | GPL-3.0-or-later for project-authored portions; platform APIs/toolchain not relicensed. |
+| Original graphics | Two inspected vector XML icons (bridge and calculator) and standard Android UI resources. No bundled third-party font, audio, photograph, map tiles or brand logo in the audited APK. | Current project-authored resource XML GPL-3.0-or-later; Android system icons/implementation remain platform resources. |
+| Provider information and text | Static factual contact numbers, independent service names, links and short project-written explanatory/safety summaries, not provider logos, site copies, downloaded data or hosted shelter records. | No claim to license provider names, services or content. Source attribution and provider links preserved; terms apply when the user voluntarily leaves the app. Do not claim affiliation. |
+| Live and nearby features | Project code with no configured public endpoint; the app's optional WebView shell is platform-provided. No embedded server token, proprietary map SDK or credential in the inspected buildable source. | Project-authored client code GPL-3.0-or-later. No claim that external service content or an unreviewed backend is licensed. |
+| Build dependency/toolchain | Android SDK platform 35, Build Tools 35.0.0 (aapt2, D8, zipalign), OpenJDK and ZIP utilities; used to build but not bundled into source/APK. | Maintain separate license notices and F-Droid's build-tool policies. Pin versions and independently verify build. |
+| Historical preview/archives | Older preview and experimental source/APK archives outside android/ are preserved for provenance, not part of the new F-Droid recipe. | Not covered by a blanket relicensing claim. Do not use historical artifacts as build inputs. |
+
+This is a scoped source/component inspection, not a legal opinion or exhaustive provenance guarantee. No external copyrighted component or incompatible asset was identified in the current buildable Android tree. The owner has approved licensing the project's own code; a maintainer and rights review remain necessary for public distribution, especially if later versions import third-party content. All new contributions and assets must retain documented compatible rights.
+
+Provider factual information: [National Human Trafficking Hotline](https://humantraffickinghotline.org/en/get-help), [National Domestic Violence Hotline](https://www.thehotline.org/get-help/), [211](https://211.org/about-us/your-local-211), [NCMEC](https://www.missingkids.org/), [NNEDV Safety Net](https://www.techsafety.org/), [911](https://www.911.gov/calling-911/frequently-asked-questions/). No test contacts, private shelter queries, provider material redistribution, or automated reports performed as part of this review.
+
+License context: [GNU GPL v3](https://www.gnu.org/licenses/gpl-3.0.html), [F-Droid inclusion policy](https://f-droid.org/en/docs/Inclusion_Policy/), [GNU applying license notices](https://savannah.gnu.org/maintenance/ValidNotices/).

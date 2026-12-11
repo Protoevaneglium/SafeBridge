@@ -1,0 +1,330 @@
+[
+  {
+    "path": "ANDROID-0.11.10.md",
+    "sha256": "8b6a821345d3fe3a4988e03845480c20392778fe24295a43c90578d6815094c7"
+  },
+  {
+    "path": "ANDROID-0.11.11.md",
+    "sha256": "edd33ca4b364ed49e555717a823da1ba70fc5090312748fb04d5794d4a4ee440"
+  },
+  {
+    "path": "ANDROID-0.11.12.md",
+    "sha256": "df97a5bdb6c6e18812ec5bde8f9159cc7275bd3d187f07b78f98efbc31a66ead"
+  },
+  {
+    "path": "ANDROID-0.11.13.md",
+    "sha256": "43bbd61c0dfcca55f49117cf016d1a2cede16df23f7d5d50759b2080b681ab1d"
+  },
+  {
+    "path": "ANDROID-0.11.14.md",
+    "sha256": "8bebcfc42ffa8ce9c10fd884489815356436c8a4c5dbe8d8e7726d343ed1a5dd"
+  },
+  {
+    "path": "ANDROID-0.11.9.md",
+    "sha256": "0068c030b74d2c6a1dbb577cdad92cb8fc8dfa237afd973ac626249737868cf9"
+  },
+  {
+    "path": "COPYRIGHT.md",
+    "sha256": "6b21b84843650de403bfea5f797ceb941d1cff0f0632a02e654f7b8968388f41"
+  },
+  {
+    "path": "LICENSE",
+    "sha256": "3972dc9744f6499f0f9b2dbf76696f2ae7ad8af9b23dde66d6af86c9dfb36986"
+  },
+  {
+    "path": "app/src/main/AndroidManifest.xml",
+    "sha256": "3bcb4d377a6a02f59418c41750d34c8efe20cfcbb76ce99aa0b230835f9bb539"
+  },
+  {
+    "path": "app/src/main/java/com/stange/safebridge/Calculator.java",
+    "sha256": "6520c053a334ef992f4c80f9057a8129442fefff3d95385f240e55e21610fa14"
+  },
+  {
+    "path": "app/src/main/java/com/stange/safebridge/CalculatorPanel.java",
+    "sha256": "621f6ea18bbf35c357adc23b8f6790c485b131f28bc0b95efc80d87151a4e889"
+  },
+  {
+    "path": "app/src/main/java/com/stange/safebridge/CaptureSpacePolicy.java",
+    "sha256": "360091334e236efbca68e770806e309376dc4838b6d545a389c62946b7727ae8"
+  },
+  {
+    "path": "app/src/main/java/com/stange/safebridge/ContinuousScroll.java",
+    "sha256": "8146ed80137027d05158facc5d5e3d9cf0b91a812e300a9e190ee83b11f7f6fd"
+  },
+  {
+    "path": "app/src/main/java/com/stange/safebridge/EndpointOriginRules.java",
+    "sha256": "9fb6f0b7d9eb4abae31322066c5c473d12bebe87888945d48ab3b50d59bcdeb5"
+  },
+  {
+    "path": "app/src/main/java/com/stange/safebridge/FocusBookmark.java",
+    "sha256": "6e5b5f88dff6f84328d43ac4a4cb96b516339c480b4d245ba56fcf26e2cc9481"
+  },
+  {
+    "path": "app/src/main/java/com/stange/safebridge/HttpsLiveTransport.java",
+    "sha256": "08ea6cab5f56792c9f114ecdd8baf1ceae4daf4a93ab3b78bfdad625e70274a3"
+  },
+  {
+    "path": "app/src/main/java/com/stange/safebridge/LiveConfig.java",
+    "sha256": "0644d388f0b18cbfa376b72d7cf81d3639ec744a508d5dd65b94c8468efc840d"
+  },
+  {
+    "path": "app/src/main/java/com/stange/safebridge/LiveLocationService.java",
+    "sha256": "a079db8fd40fdef2ee11e07b33998cf98d5bccbab6c5c023ef20a4ee471d5b02"
+  },
+  {
+    "path": "app/src/main/java/com/stange/safebridge/LiveSessionChoice.java",
+    "sha256": "ced0b9ce0c3983565a4e1a5cd22ed607be1e113685ff408df59ab40c47b28c96"
+  },
+  {
+    "path": "app/src/main/java/com/stange/safebridge/LiveSessionStore.java",
+    "sha256": "d585ee1b38d2cef397cbb854aba625d892a1745ff4c89f2c1af1daeb05da5a78"
+  },
+  {
+    "path": "app/src/main/java/com/stange/safebridge/LocalLocationService.java",
+    "sha256": "206cfb271c9521bfd0a13e5da07d2e665d2de82b71a3a5867eefc7d00ef887fe"
+  },
+  {
+    "path": "app/src/main/java/com/stange/safebridge/LocationFix.java",
+    "sha256": "79a0de526c8283ac4abcafc554ebca5be54e4c4de89f5325917673e4d0c4b051"
+  },
+  {
+    "path": "app/src/main/java/com/stange/safebridge/LocationSnapshot.java",
+    "sha256": "ab7b5a4f7829d90c76b4e5953add0fd5af190713d95022622b7931ae79f343bd"
+  },
+  {
+    "path": "app/src/main/java/com/stange/safebridge/MainActivity.java",
+    "sha256": "aff5d9539cec04e4129895ee9d33e8fbbf5cc0e6e6dae2f0800098998fc39be3"
+  },
+  {
+    "path": "app/src/main/java/com/stange/safebridge/MediaMetadataExport.java",
+    "sha256": "253feceaccc72ce1d653580f924b7a5a889cc99ebd082e11fa27d88ec2de20b3"
+  },
+  {
+    "path": "app/src/main/java/com/stange/safebridge/NavigationState.java",
+    "sha256": "0f41fc0943a7bcfb6a62fea9e89a63a7e45128dccd48d85017fee1cabb050981"
+  },
+  {
+    "path": "app/src/main/java/com/stange/safebridge/NearbyMapActivity.java",
+    "sha256": "55dd1c81f13817ef9918ef832356ee179797b5c44001fe5021633309a21c1d94"
+  },
+  {
+    "path": "app/src/main/java/com/stange/safebridge/NearbyMapConfig.java",
+    "sha256": "32f9b69272f5db5e6b73dbb0ba287c34ca8de4087dec41e5225a0a4d811713f8"
+  },
+  {
+    "path": "app/src/main/java/com/stange/safebridge/NearbyMapResource.java",
+    "sha256": "40d32ad49e43358f17c7b29b06d3f8187a9d91ce252207b3c2c116847ad1bc62"
+  },
+  {
+    "path": "app/src/main/java/com/stange/safebridge/PagedDialog.java",
+    "sha256": "5aa494c2af71034896626f10bdb9c0a905cbe80b823ced82793a69b49bac0f95"
+  },
+  {
+    "path": "app/src/main/java/com/stange/safebridge/PhotoOverlay.java",
+    "sha256": "33f2d4d242640df3f5cdfef43f5e80f403d7d28c9a030b208ea532449733cb84"
+  },
+  {
+    "path": "app/src/main/java/com/stange/safebridge/PhotoOverlayPolicy.java",
+    "sha256": "b1acf815dc4080ab58172de9c69e04a9df205084bd534bd112e65c56db132726"
+  },
+  {
+    "path": "app/src/main/java/com/stange/safebridge/PreparedAccessRules.java",
+    "sha256": "9976ddbe3a22664152b6576875af2b27f20459aad65609f8ba3279bc9681d147"
+  },
+  {
+    "path": "app/src/main/java/com/stange/safebridge/PreparedAccessStore.java",
+    "sha256": "d4154dd94f7dd134d48a9005b638cd17b0986dd1bb19026efe439c2164b04077"
+  },
+  {
+    "path": "app/src/main/java/com/stange/safebridge/PreparedReplacementGate.java",
+    "sha256": "7393a47b0b4345755f07b3f5667314764c96097ed4eed624f34afa025e4351c6"
+  },
+  {
+    "path": "app/src/main/java/com/stange/safebridge/PreparedSetupFile.java",
+    "sha256": "c9e12569a73741c761413860740d1a58ebcf372ba8719d0571dc7a2356063b02"
+  },
+  {
+    "path": "app/src/main/java/com/stange/safebridge/QuickCaptureGate.java",
+    "sha256": "c37a33295e37a22c1bd3c4de4fd26820de24b00d9f5901f5979341333c666689"
+  },
+  {
+    "path": "app/src/main/java/com/stange/safebridge/RecordingActivity.java",
+    "sha256": "cefe1b130756391ed06300ceefc45de774802e9f47305c775fd67ffa5813b587"
+  },
+  {
+    "path": "app/src/main/java/com/stange/safebridge/RecordingFiles.java",
+    "sha256": "aa5f4f8d768f70c81b353c8a4dfd4127a51ba5599315260ea5d65d9fe00e7467"
+  },
+  {
+    "path": "app/src/main/java/com/stange/safebridge/RecordingMetadataText.java",
+    "sha256": "55cdebf566d6270133cf8e0858f0ec3a0e3ae1573f84874541bb1adab7419f75"
+  },
+  {
+    "path": "app/src/main/java/com/stange/safebridge/RecordingProvider.java",
+    "sha256": "5442a112a42dad27635f55397fbb152f244934db4b6a28396de799c1c465f74a"
+  },
+  {
+    "path": "app/src/main/java/com/stange/safebridge/ScreenPrivacy.java",
+    "sha256": "24b92f61aacfaa3d9c40a7620a771f5192eb58b3d79871b686d9d7eea27b613c"
+  },
+  {
+    "path": "app/src/main/java/com/stange/safebridge/UtilityChrome.java",
+    "sha256": "8329132c7c24e92edb77f10e20bb4778dabb877a5cc03f69c3400d6c81277015"
+  },
+  {
+    "path": "app/src/main/java/com/stange/safebridge/VideoOverlay.java",
+    "sha256": "fcf0927037a8a209d958f829013e056d933c7ef7a8cd77323384a30ace983074"
+  },
+  {
+    "path": "app/src/main/java/com/stange/safebridge/VideoStampPolicy.java",
+    "sha256": "01f5cc1395e41c55562d5b22d1c9974259e7e226cdd0962b914cb88dc3a2b7b2"
+  },
+  {
+    "path": "app/src/main/java/com/stange/safebridge/live/LiveCoordinator.java",
+    "sha256": "e357e21e7017f0bbb1f8a29ee0e959a3d6f586a284c87586f906a238f4ef561c"
+  },
+  {
+    "path": "app/src/main/java/com/stange/safebridge/live/LiveInterruptionPolicy.java",
+    "sha256": "d34d3ded4ab55420adbaad76348d39b141ad395248b63f2a9e3741eb4ef38621"
+  },
+  {
+    "path": "app/src/main/java/com/stange/safebridge/live/LiveResetOnlyStore.java",
+    "sha256": "307808a3fb2524d46cbc3d5d55b0eefc97cba103125ebd275cc808fbd3d12635"
+  },
+  {
+    "path": "app/src/main/java/com/stange/safebridge/live/LiveRetryPolicy.java",
+    "sha256": "e4a06e016c6e7eea29e9f98b615b3193abb2f87eb6fd50c72c384e035eff09cc"
+  },
+  {
+    "path": "app/src/main/res/drawable/ic_bridge.xml",
+    "sha256": "fc933c4ea5c0e9608a2536cef9dc3766284552cf64b389d51bc182f80dd710c0"
+  },
+  {
+    "path": "app/src/main/res/drawable/ic_calculator.xml",
+    "sha256": "86e55afb202bf144293e0fa413a24b5467f1c40fb2212daea077f715731db9b2"
+  },
+  {
+    "path": "app/src/main/res/values/styles.xml",
+    "sha256": "24b87b08431af65277cc689e7e0b2bc02713b0b83b85730bee4e4a65b6951687"
+  },
+  {
+    "path": "app/src/main/res/xml/backup_rules.xml",
+    "sha256": "c988548a172eb8668c557bfafc74ed853a25ec87c09add6bbd156fad6649f032"
+  },
+  {
+    "path": "app/src/main/res/xml/data_extraction_rules.xml",
+    "sha256": "9c0680166f549a448ff3b4acc76af3c08b854ccbb0e9278062fcf8f788504f1b"
+  },
+  {
+    "path": "distribution/F-DROID-READINESS.md",
+    "sha256": "2e3005755faa9f5645ab3249a715cbee1065932dddec0ec49bcfa9d26c93ecd5"
+  },
+  {
+    "path": "distribution/SIGNING-CONTINUITY.md",
+    "sha256": "6279394c570bd2f66a696a56248f2d5404bd594c3e1f6f0b09e0bbb859c8d622"
+  },
+  {
+    "path": "distribution/THIRD-PARTY-REVIEW.md",
+    "sha256": "9800d1565c26d239fade12bfd351ceebf32b31aff5ed138595e5cea13211dade"
+  },
+  {
+    "path": "distribution/TOOLCHAIN-SHA256.txt",
+    "sha256": "c0f2d83a1821a218237e1bf5e4ff5f1f2e76648cea94ba4497ba344a8221a903"
+  },
+  {
+    "path": "scripts/build.sh",
+    "sha256": "3379e456fd82771839aaa54b7e505988f4efb075044100704b0536d18d396804"
+  },
+  {
+    "path": "scripts/checks.py",
+    "sha256": "ad9a72917ecee2f59663f037fde921057e3d314c552a476bf8fea35605e97422"
+  },
+  {
+    "path": "scripts/test-host.sh",
+    "sha256": "2ad14f1a857bde4b16affd48309b893d45c373bc9fb4ca3e2ffce36bd3e0c802"
+  },
+  {
+    "path": "tests/ActionFirstSourceCheck.py",
+    "sha256": "5b19efe0948174f88c14b5ce0271e814d8055abdeadcc84d0d670d63581560a1"
+  },
+  {
+    "path": "tests/CalculatorTest.java",
+    "sha256": "9bbd3b612450830b3ee0144f4782f4c351d68d26c4362b74d4c1471f87cabc66"
+  },
+  {
+    "path": "tests/CaptureSpacePolicyTest.java",
+    "sha256": "d878529c6830577a91239a8e8aacccec78dd527713fe0e104e20568bf46becde"
+  },
+  {
+    "path": "tests/EndpointOriginRulesTest.java",
+    "sha256": "7aecf6d28ea5f77d4f78e2e5c3b84b729e1070992206a1e3fabad2f2dce51469"
+  },
+  {
+    "path": "tests/LiveInterruptionPolicyTest.java",
+    "sha256": "8fa3f62b7bea67bc32330c9cfc355cd3a3d9a19d58b6e1deeac7727e0e04d0d6"
+  },
+  {
+    "path": "tests/LiveResetOnlyStoreTest.java",
+    "sha256": "ac48475cd0d716198e00cbba99c3a7619a6aa8376e07d8da6391589dce95d845"
+  },
+  {
+    "path": "tests/LiveRetryPolicyTest.java",
+    "sha256": "d8fa1dcbf97bc488752b24b332ccf13e7f03e13078a5e6b568c993f10ae1b114"
+  },
+  {
+    "path": "tests/LiveSessionChoiceTest.java",
+    "sha256": "25118d0ad931891f4675607b08ea90560b535492b1c43b11db34908fc6d6f611"
+  },
+  {
+    "path": "tests/LocationFixTest.java",
+    "sha256": "800c78a39c6be84eda3edfca6c9586efc58c93d702ccc8f6025993bb264c3d6c"
+  },
+  {
+    "path": "tests/MediaMetadataExportTest.java",
+    "sha256": "6ba12531e461a8de4eb80428003bd9cf2906d315523044d91f6ed75c12ad9981"
+  },
+  {
+    "path": "tests/NavigationTest.java",
+    "sha256": "ff5ae522ce2d1960720b3305c641348580d53ee79cd1b4c4351816f0d0278d3c"
+  },
+  {
+    "path": "tests/PhotoOverlayPolicyTest.java",
+    "sha256": "f21d419f9d2a3617072fb00943d192c70a4179721b0ac7450fc44b4d142f2fdb"
+  },
+  {
+    "path": "tests/PreparedAccessRulesTest.java",
+    "sha256": "a1e48381712f879c99593b037ac7af87566514148d6780f896beb3dbb70912ec"
+  },
+  {
+    "path": "tests/PreparedReplacementGateTest.java",
+    "sha256": "4b8dc312b5cfc73a09972761db09054ab998eaf9d47f6e1570c8ef4f699fe926"
+  },
+  {
+    "path": "tests/PreparedReplacementSourceCheck.py",
+    "sha256": "2c09813ef1aad7b770b275d8db096d8c1f61a802f5b1ee87f34ca4dc451bc670"
+  },
+  {
+    "path": "tests/PreparedSetupFileTest.java",
+    "sha256": "c101cc497749faf3709d7310a5b7a09c8b973bfd3985d9e20342f782fa55e687"
+  },
+  {
+    "path": "tests/PrivacyHandoffSourceCheck.py",
+    "sha256": "1126054eb565eb468d979872f659d667dd20e32a5f1ca685deb6208105c480b7"
+  },
+  {
+    "path": "tests/QuickCaptureGateTest.java",
+    "sha256": "487cf8be19d7a79a12159b8f28832a143a83f7e9e6ecc9c4808933e4970d7f8c"
+  },
+  {
+    "path": "tests/RecordingFilesTest.java",
+    "sha256": "0dec995226ca46e7db127df69f1ab79b6a3e1743068cc9ddd338859f24a08bce"
+  },
+  {
+    "path": "tests/RecordingMetadataTextTest.java",
+    "sha256": "7cc9bcc9eff0f01a54a3ac114e33177bcbf8aef37041651713ae84d67243d16c"
+  },
+  {
+    "path": "tests/VideoStampPolicyTest.java",
+    "sha256": "592bc9115422e8b050719e22e4b2e8c87bb315ad3cf8e4d6e2a4268036c3161f"
+  }
+]
