@@ -1,6 +1,18 @@
-# Safe Bridge — experimental Android test
+# SafeBridge — public Android beta
 
-**Latest test checkpoint: [0.11.9 stamped video and one-tap sharing](experimental/0.11.9/README.md)** · [test APK](experimental/0.11.9/SafeBridge-0.11.9-stamped-video-lab-experimental.apk) · [Android source](experimental/0.11.9/SafeBridge-0.11.9-android-source.zip) · [SHA-256 checksums](experimental/0.11.9/SHA256SUMS).
+**[SafeBridge 0.11.14 Beta (signed APK and release notes)](https://github.com/Protoevaneglium/SafeBridge/releases/tag/v0.11.14-beta)** · [Matching GPL-3.0-or-later Android source](https://github.com/Protoevaneglium/SafeBridge/tree/v0.11.14-beta) · [Beta test guide](https://github.com/Protoevaneglium/SafeBridge/blob/v0.11.14-beta/android/ANDROID-0.11.14.md).
+
+SafeBridge is a free independent safety-resource app, with no advertising, subscription, account or donation requirement. The beta simplifies Home into immediately accessible action buttons, with separate Support and Privacy areas. This is an evaluation build, not an emergency service or a production-ready safety system. Hosted live location sharing is not configured; physical device and accessibility testing remain pending.
+
+Existing test users: install the signed beta over your existing package without uninstalling or clearing data. See the release notes for known limitations and SHA-256 checksums.
+
+## Historical test checkpoints
+
+The previous prototype and checkpoints below are retained for history. Use the beta link above for the current version.
+
+### Safe Bridge — earlier experimental Android test
+
+**Earlier test checkpoint: [0.11.9 stamped video and one-tap sharing](experimental/0.11.9/README.md)** · [test APK](experimental/0.11.9/SafeBridge-0.11.9-stamped-video-lab-experimental.apk) · [Android source](experimental/0.11.9/SafeBridge-0.11.9-android-source.zip) · [SHA-256 checksums](experimental/0.11.9/SHA256SUMS).
 
 This is an experimental developer test, not an emergency-ready app. Native codec and recipient-app behavior await device testing; the live service remains unconfigured. The original prototype README below is historical and describes its own earlier package/build, not this checkpoint.
 
